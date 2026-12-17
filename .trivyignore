@@ -2,4 +2,9 @@
 # Every entry needs a reason, a tracking link, and an exp: date — Trivy stops
 # ignoring the finding after that date, so an exception cannot outlive its fix.
 #
-# (No exceptions currently. CVE-2026-73231 was removed when faker 10 landed — #52.)
+# CVE-2026-73231 was removed when faker 10 landed — #52.
+
+# busybox / busybox-binsh / ssl_client 1.37.0-r21 — heap overflow in ifsbreakup() (DoS).
+# Fix 1.37.0-r22 is not yet in alpine/v3.22/main, so `apk upgrade` cannot pull it.
+# Not reachable from mockstar's entrypoint (bun, no shell). Tracking: #70
+CVE-2026-38754 exp:2027-01-16
